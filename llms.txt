@@ -1,0 +1,13 @@
+# Frequency sensing across hidden phase resets
+
+Can two sources with identical coherence time support radically different frequency precision? Yes. Even the complete channels on every three selected qubits can agree while the optimal local information about a common frequency differs by a diverging factor.
+
+With hidden uniform phase resets of probability p at most one half, optimal local frequency information from n parallel qubits scales as n min(n,1/p)³, exceeding matched Gaussian drift by order p⁻² in long trains.
+
+Scope. Independent increments with common uniform initial phase. Parallel single exposure at each slot, arbitrary ancilla, local Fisher information. For Gaussian variance −2 log(1−p), the two models match through three slots.
+
+- Read [the overview](README.md) for the physical task.
+- Start with [Which phase histories the probes can see](science/model.md) for conventions and the first reduction.
+- Use [Predicting the generator from sparse cuts](science/proof.md) for the rest of the derivation.
+- Follow [the study path](learning/README.md) for the educational source and milestones.
+- Check [attribution](references/README.md) and [finite verification](verification/README.md) before reusing a result.
