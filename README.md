@@ -15,6 +15,12 @@ For long trains with np at least one, resets permit an advantage of order p⁻²
 
 Run `python3 verification/check.py` at the repository root. See the [finite checks](verification/README.md) for requirements and expected output.
 
+## Frequency without a prior interval
+
+A multiscale receiver attains the inverse local information orders in worst-case circular risk over the entire frequency circle for both hidden resets and matched Gaussian drift.
+
+[Derivation and scope](science/unambiguous-frequency.md) · [Worked example](learning/README.md#unambiguous-frequency) · [Finite check](verification/check_unambiguous_frequency.py)
+
 ## Purpose and contact
 
 This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).

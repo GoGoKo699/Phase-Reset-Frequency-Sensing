@@ -11,3 +11,7 @@ Scope. Independent increments with common uniform initial phase. Parallel single
 - Use [Predicting the generator from sparse cuts](science/proof.md) for the rest of the derivation.
 - Follow [the study path](learning/README.md) for the educational source and milestones.
 - Check [attribution](references/README.md) and [finite verification](verification/README.md) before reusing a result.
+
+Frequency without a prior interval
+A multiscale receiver attains the inverse local information orders in worst-case circular risk over the entire frequency circle for both hidden resets and matched Gaussian drift.
+Read science/unambiguous-frequency.md for the proof, learning/README.md for the exercise and verification/README.md for the check.

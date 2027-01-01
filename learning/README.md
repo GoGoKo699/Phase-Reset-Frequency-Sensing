@@ -196,3 +196,13 @@ Builds on M09, M10, M25, M27, M28 · [Predicting the generator from sparse cuts]
 Combining the two upper bounds with the two block choices shows a diverging local advantage despite identical three-slot experiments.
 
 Builds on M14, M20, M21, M22, M29 · [Predicting the generator from sparse cuts](../science/proof.md)
+
+<a name="unambiguous-frequency"></a>
+
+## Frequency without a prior interval
+
+Why can a long block have high local information and still fail globally? Take block half-length four.
+
+**Solution.** A phase multiplier 16 makes frequencies separated by π/8 identical. The one-slot separation fixes a coarse angle, and blocks of half-lengths two and four refine it without discarding that information.
+
+[Full argument](../science/unambiguous-frequency.md) · [Check the calculation](../verification/check_unambiguous_frequency.py)
